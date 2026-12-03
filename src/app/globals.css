@@ -148,7 +148,10 @@ section { position: relative; }
   .hero-note { display: none; }
   .hero-pill { bottom: 26vh; }
   .hero-scroll { display: none; }
-  .float { opacity: 0.9; }
+  .sobre { padding-top: 34vh; padding-bottom: 34vh; }
+  .float { opacity: 0.9; width: 22vw; }
+  .f1 { left: 5vw; top: 5%; }
+  .f2 { right: 5vw; top: auto; bottom: 5%; width: 20vw; }
   .f3 { display: none; }
   .jgrid { grid-template-columns: repeat(6, 1fr); gap: 44px 16px; }
   .c1 { grid-column: 1 / 7; }
