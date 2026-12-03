@@ -42,6 +42,7 @@ export default function Footer() {
 
       <div className="f-line">
         <span>© {new Date().getFullYear()} Brilhante Conceito. Todos os direitos reservados.</span>
+        <span style={{ opacity: 0.6 }}>Desenvolvido por <b>MarcosLab</b></span>
         <a href="#inicio" className="bracket">[ Voltar ao topo ]</a>
       </div>
 
